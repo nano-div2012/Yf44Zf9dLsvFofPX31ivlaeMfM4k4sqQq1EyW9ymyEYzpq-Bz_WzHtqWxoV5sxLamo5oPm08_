@@ -1,6 +1,8 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Reha",
+  "packageName": "com.web2apk.reha21dh",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "wake_lock"
+  ]
 }
